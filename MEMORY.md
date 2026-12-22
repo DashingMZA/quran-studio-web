@@ -392,3 +392,9 @@
   site versions 1200x675 + 600x338 replaced public/blog covers
   (same filenames) in commit 83450b3 (50 files, GitHub web UI).
 - Owner redeploys manually on Cloudflare; live check after that.
+
+## 2026-12-22 — Repo skills folder (.agents/skills)
+- Owner asked for the quran-blog-hero skill to live in the repo at
+  `.agents/skills/quran-blog-hero/SKILL.md`, with AGENTS.md pointing
+  agents to `.agents/skills/` so skills get used; more skills can be
+  added later (new folder + SKILL.md + one line in AGENTS.md list).
