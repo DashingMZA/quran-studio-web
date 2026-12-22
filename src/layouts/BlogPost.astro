@@ -24,7 +24,7 @@ const dateStr = pubDate.toLocaleDateString("en-US", {
 
 <Layout
   {...seo({
-    title: title + " | " + SITE_NAME + " Blog",
+    title: title,
     description,
     path: "/blog/" + slug,
   })}
@@ -32,7 +32,7 @@ const dateStr = pubDate.toLocaleDateString("en-US", {
   <Nav />
   <main>
     <article class="section">
-      <div class="container prose">
+      <div class="container">
         <p class="blog-back"><a href="/blog">← All articles</a></p>
         <h1 class="section-title">{title}</h1>
         <p class="section-sub">{dateStr} · {SITE_NAME} Blog</p>
