@@ -447,3 +447,15 @@
   Local build verified: valid JSON/XML, llms-full ~180 KB.
 - Owner approved adding the llms-full.txt discovery link to
   the head next to llms.txt (Layout.astro).
+
+## 2026-12-22 — PageSpeed desktop check + small fixes
+- Live verified after owner redeploy: WebP covers, prev/next,
+  per-article og:image, orignal-blogs, llms-full/atom/feed.json.
+- PSI: mobile 100/95/100/100; desktop Perf intermittent
+  76 (CLS 0.731, body culprit) vs 100 (CLS 0) across 3 runs —
+  FCP/LCP 0.7s, TBT 0. Prime suspect AdSense auto/anchor ad
+  fill (unproven); owner to check Auto ads in AdSense.
+  Consent gating stays OFF until AdSense approval.
+- Fixes pushed: consent Privacy Policy link underlined
+  (a11y 95), screenshot carousel 960w variants (2981a37) +
+  sizes 830px so desktop stops loading 1280w (38->28 KB).

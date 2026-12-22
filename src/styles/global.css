@@ -1339,6 +1339,8 @@ a.logo {
 }
 .consent p a {
   color: var(--green);
+  /* Accessibility: links must not rely on color alone (PSI 95 -> 100) */
+  text-decoration: underline;
 }
 .consent-btns {
   display: flex;

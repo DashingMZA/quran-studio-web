@@ -7,6 +7,7 @@ const shots = [
   {
     src: "/screenshots/app-editor.webp",
     src640: "/screenshots/app-editor-640.webp",
+    src960: "/screenshots/app-editor-960.webp",
     thumb: "/screenshots/app-editor-thumb.webp",
     alt: "Quran Studio editor",
     title: "Editor",
@@ -15,6 +16,7 @@ const shots = [
   {
     src: "/screenshots/app-about.webp",
     src640: "/screenshots/app-about-640.webp",
+    src960: "/screenshots/app-about-960.webp",
     thumb: "/screenshots/app-about-thumb.webp",
     alt: "About dialog",
     title: "About",
@@ -23,6 +25,7 @@ const shots = [
   {
     src: "/screenshots/app-settings.webp",
     src640: "/screenshots/app-settings-640.webp",
+    src960: "/screenshots/app-settings-960.webp",
     thumb: "/screenshots/app-settings-thumb.webp",
     alt: "Download settings",
     title: "Export Settings",
@@ -31,6 +34,7 @@ const shots = [
   {
     src: "/screenshots/app-full.webp",
     src640: "/screenshots/app-full-640.webp",
+    src960: "/screenshots/app-full-960.webp",
     thumb: "/screenshots/app-full-thumb.webp",
     alt: "Quran Studio full editor",
     title: "Full View",
@@ -48,8 +52,8 @@ const shots = [
       <div class="shots-main">
         <img
           src={shots[0].src}
-          srcset={shots[0].src640 + " 640w, " + shots[0].src + " 1280w"}
-          sizes="(max-width: 640px) 640px, 1280px"
+          srcset={shots[0].src640 + " 640w, " + shots[0].src960 + " 960w, " + shots[0].src + " 1280w"}
+          sizes="(max-width: 640px) 100vw, 830px"
           alt={shots[0].alt}
           id="qs-shot-img"
           width="1280"
@@ -101,7 +105,7 @@ const shots = [
       img.style.opacity = "0";
       setTimeout(function () {
         img.src = s.src;
-        img.srcset = s.src640 + " 640w, " + s.src + " 1280w";
+        img.srcset = s.src640 + " 640w, " + s.src960 + " 960w, " + s.src + " 1280w";
         img.alt = s.alt;
         titleEl.textContent = s.title;
         textEl.textContent = s.text;
