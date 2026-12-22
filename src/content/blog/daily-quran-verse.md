@@ -2,7 +2,7 @@
 title: "Daily Quran Verse: 30 Short Verses for Every Day of the Month"
 description: "A daily quran verse for every day of the month: 30 short verses on gratitude, patience, hope and guidance, with translations and references to reflect on."
 pubDate: "Dec 12 2026"
-heroImage: "/blog/daily-quran-verse.jpg"
+heroImage: "/blog/daily-quran-verse.webp"
 ---
 
 Reading one daily quran verse is one of the simplest habits a Muslim can build. You do not need an hour or a long study session. One short verse, read slowly in the morning and thought about during the day, keeps your heart connected to the Quran even on busy days. Below are 30 short, well-known verses — one for every day of the month — grouped by theme, each with its translation and reference.

@@ -2,7 +2,7 @@
 title: "Quran Verses About Marriage: Love, Mercy and Partnership in Islam"
 description: "Explore quran verses about marriage on love, mercy and tranquillity, including 30:21 and 2:187, and what they teach about a strong, kind Muslim marriage."
 pubDate: "Dec 13 2026"
-heroImage: "/blog/quran-verses-about-marriage.jpg"
+heroImage: "/blog/quran-verses-about-marriage.webp"
 ---
 
 The Quran verses about marriage paint a picture that surprises many people: marriage is described not merely as a contract, but as a sign of Allah, a source of tranquillity, and a relationship built on love and mercy. The most famous of these verses says: "And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy" (Quran 30:21). In a single verse, the Quran gives marriage its purpose, its emotional foundation, and its spiritual rank.

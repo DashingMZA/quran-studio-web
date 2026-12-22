@@ -2,7 +2,7 @@
 title: "How Many Surahs Are in the Quran? The Complete List of 114 Surahs"
 description: "How many surahs are in the quran? There are 114 surahs in total. Learn what a surah is, Makki and Madani chapters, longest and shortest, and the order."
 pubDate: "Dec 20 2026"
-heroImage: "/blog/how-many-surahs-in-quran.jpg"
+heroImage: "/blog/how-many-surahs-in-quran.webp"
 ---
 
 There are **114 surahs** in the Quran. That is the direct answer to "how many surahs are in the quran" — every printed and digital copy of the Quran, in every country, contains the same 114 chapters, beginning with Al-Fatihah (The Opening) and ending with An-Nas (Mankind). In this guide you will learn what a surah is, how the 114 surahs are organised, which are the longest and shortest, and how the chapters are grouped so you can find your way around the Quran with confidence.

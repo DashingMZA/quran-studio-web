@@ -2,7 +2,7 @@
 title: "Yaseen Surah in the Quran: Full Guide to Surah Yasin (Text, Benefits, Recitation)"
 description: "Yaseen surah quran guide: Surah Yasin is the 36th chapter with 83 verses, called the heart of the Quran. Learn its themes, benefits and recitation tips."
 pubDate: "Dec 21 2026"
-heroImage: "/blog/surah-yaseen-quran.jpg"
+heroImage: "/blog/surah-yaseen-quran.webp"
 ---
 
 Surah Yaseen is one of the most loved chapters in the Quran. If you searched for "yaseen surah quran," here is the short answer: Surah Yasin (also spelled Yaseen or Ya-Sin) is the 36th surah of the Quran, it has 83 verses, and it was revealed in Makkah. It is widely known as the "heart of the Quran," and Muslims around the world recite it for reflection, comfort, and blessing, especially on Friday nights and for the sick and deceased. This guide explains its themes, its virtues, and how to recite and share it beautifully.

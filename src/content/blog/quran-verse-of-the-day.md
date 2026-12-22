@@ -2,7 +2,7 @@
 title: "Quran Verse of the Day: How to Start a Daily Verse Habit (With Examples)"
 description: "Quran verse of the day made simple: benefits of a daily verse, 7 beautiful example verses for your week, and how to share them on WhatsApp and reels daily."
 pubDate: "Dec 18 2026"
-heroImage: "/blog/quran-verse-of-the-day.jpg"
+heroImage: "/blog/quran-verse-of-the-day.webp"
 ---
 
 A **Quran verse of the day** is a simple habit: read, reflect on, and share one verse from the Quran every day. It takes only a few minutes, yet it keeps your heart connected to Allah's words through busy schedules, and it is one of the easiest ways to spread benefit to family and friends. This guide explains why the habit works, gives you seven beautiful verses for your first week, and shows how to share a daily verse on WhatsApp, Instagram, and beyond.

@@ -3,7 +3,7 @@ title: "How to Make Quran Recitation Videos for YouTube"
 description: "Learn how to make quran recitation video content for YouTube, from picking verses and a reciter to styling, exporting in HD, and uploading it."
 pubDate: "Oct 15 2026"
 updatedDate: "Dec 22 2026"
-heroImage: "/blog/how-to-make-quran-recitation-videos.jpg"
+heroImage: "/blog/how-to-make-quran-recitation-videos.webp"
 ---
 
 ## YouTube Quran Recitation: Video Creation Tutorial

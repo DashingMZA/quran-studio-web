@@ -3,7 +3,7 @@ title: "Best Arabic Fonts for Quran Videos (Beautiful & Readable)"
 description: "Discover the best arabic fonts quran videos need: classic Quranic styles, clean modern options, and readability tips for phones, TV, and social media."
 pubDate: "Oct 19 2026"
 updatedDate: "Dec 22 2026"
-heroImage: "/blog/best-arabic-fonts-quran-videos.jpg"
+heroImage: "/blog/best-arabic-fonts-quran-videos.webp"
 ---
 
 ## Arabic Typography: Best Fonts for Quran Videos

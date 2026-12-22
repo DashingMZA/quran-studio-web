@@ -3,7 +3,7 @@ title: "How to Sync Quran Audio with Text Perfectly"
 description: "Learn how to sync quran audio with video so every verse highlights at exactly the right moment, using automatic timing instead of hours of manual work."
 pubDate: "Oct 17 2026"
 updatedDate: "Dec 22 2026"
-heroImage: "/blog/how-to-sync-quran-audio-with-text.jpg"
+heroImage: "/blog/how-to-sync-quran-audio-with-text.webp"
 ---
 
 ## Quran Audio Synchronization: Match Text and Recitation

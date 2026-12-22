@@ -2,7 +2,7 @@
 title: "Surah Al-Kahf in the Quran: Friday Recitation, Benefits and Lessons"
 description: "Surah Al-Kahf in the quran is the 18th chapter with 110 verses. Learn its four stories, why Muslims read it every Friday, and its well-known virtues."
 pubDate: "Dec 15 2026"
-heroImage: "/blog/surah-al-kahf-quran.jpg"
+heroImage: "/blog/surah-al-kahf-quran.webp"
 ---
 
 **Surah Al-Kahf** is the 18th chapter of the Quran, with 110 verses, revealed in Makkah. Its name means "The Cave", after the young believers who slept in a cave for centuries in its opening story. Muslims around the world recite Surah Al-Kahf every Friday, following the practice encouraged by the Prophet Muhammad ﷺ, and its four famous stories carry lessons about faith, wealth, knowledge, and power that speak directly to modern life.

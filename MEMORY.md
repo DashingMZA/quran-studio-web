@@ -419,3 +419,14 @@
   all 25 saved in `public/orignal-blogs/` (owner's spelling)
   in commit 0c96b8b. Site covers remain the 1200x675 + 600
   versions in public/blog.
+
+## 2026-12-22 — Blog covers switched to WebP quality 90
+- Owner chose WebP q90 after seeing q85/q90 samples. All 50
+  site covers converted (8.5 MB JPG -> 7.1 MB WebP) and
+  uploaded to public/blog (8cc2106). heroImage in all 25
+  articles and the srcset replace logic in blog.astro +
+  BlogPost.astro now use .webp / -600.webp. RSS + sitemap
+  pick it up from heroImage automatically. Old .jpg files
+  still in public/blog (GitHub App cannot bulk-delete;
+  owner can remove them in one local commit). Masters in
+  public/orignal-blogs stay JPG. Local build OK (39 pages).

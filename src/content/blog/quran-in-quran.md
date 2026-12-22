@@ -2,7 +2,7 @@
 title: "Quran in Quran: What the Quran Says About Itself (Complete Guide)"
 description: "Discover what the Quran in Quran says about itself: guidance, mercy and light, its 114 surahs and 30 juz, and how to read, listen and share it today easily."
 pubDate: "Dec 22 2026"
-heroImage: "/blog/quran-in-quran.jpg"
+heroImage: "/blog/quran-in-quran.webp"
 ---
 
 If you searched for "quran in quran," you probably want to know what the Quran actually is and what it says about itself. The Quran is the central religious text of Islam, believed by Muslims to be the final revelation from Allah to the Prophet Muhammad (peace be upon him), delivered through the angel Jibreel (Gabriel) over about 23 years. In its own words, it is guidance for mankind, a mercy, and a light. This guide explains how the Quran describes itself, how it is structured, and how people read, listen to, and share it today.

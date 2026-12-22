@@ -2,7 +2,7 @@
 title: "Quran Verses About Love: Allah's Love, Mercy and Compassion"
 description: "Discover quran verses about love: Allah's love for the believers, love for the Prophet, love between spouses, and mercy toward all of creation, with references."
 pubDate: "Dec 11 2026"
-heroImage: "/blog/quran-verses-about-love.jpg"
+heroImage: "/blog/quran-verses-about-love.webp"
 ---
 
 The Quran verses about love paint a picture many people do not expect. Love in the Quran is not only a feeling; it is mercy, gentleness, loyalty, and care shown in action. Allah describes His love for those who do good, the love between husband and wife as one of His signs, and the Prophet Muhammad, peace be upon him, as a mercy to the worlds. This article gathers the most important verses about love, organised by theme, with accurate translations and references.

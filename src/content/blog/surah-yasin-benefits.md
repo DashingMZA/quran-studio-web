@@ -2,7 +2,7 @@
 title: "Surah Yasin Benefits: Why It Is Called the Heart of the Quran"
 description: "Explore surah yasin benefits: why it is called the heart of the Quran, when Muslims recite it, its themes of resurrection and mercy, and how to benefit daily."
 pubDate: "Dec 8 2026"
-heroImage: "/blog/surah-yasin-benefits.jpg"
+heroImage: "/blog/surah-yasin-benefits.webp"
 ---
 
 Surah Yasin benefits are talked about in almost every Muslim home. This surah, the 36th chapter of the Quran with 83 verses, is widely known as the "heart of the Quran," and many Muslims recite it daily, on Friday nights, in times of hardship, and beside loved ones who are ill or have passed away. This article explains why Surah Yasin holds such a special place, what its main themes are, and how to benefit from it in a balanced, authentic way.
