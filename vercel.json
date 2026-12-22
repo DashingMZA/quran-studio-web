@@ -112,15 +112,5 @@
       "permanent": true,
       "source": "/:path*"
     }
-  ],
-  "rewrites": [
-    {
-      "source": "/blog",
-      "destination": "https://dispatchseo.com/hosted/rbBiWzfLYjm/blog"
-    },
-    {
-      "source": "/blog/:path*",
-      "destination": "https://dispatchseo.com/hosted/rbBiWzfLYjm/blog/:path*"
-    }
   ]
 }
