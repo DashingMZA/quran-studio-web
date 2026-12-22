@@ -1,0 +1,61 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Quran Studio",
+    "documentationUrl": "https://quranstudio.bond/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:quranstudio.bond:skill:quran-blog-hero",
+      "displayName": "Quran Blog Hero Image Skill",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://raw.githubusercontent.com/DashingMZA/quran-studio-web/main/.agents/skills/quran-blog-hero/SKILL.md",
+      "description": "Agent skill for creating YouTube-thumbnail-style hero images for Quran Studio blog articles, with verified on-image text and Arabic overlay rules.",
+      "representativeQueries": [
+        "create a thumbnail-style hero image for a Quran blog article",
+        "how to design blog cover images for Quran articles",
+        "make a 16:9 cover image with Arabic title text for a surah article"
+      ],
+      "tags": [
+        "quran",
+        "blog",
+        "image-generation",
+        "thumbnail"
+      ]
+    },
+    {
+      "identifier": "urn:air:quranstudio.bond:feed:json-feed",
+      "displayName": "Quran Studio JSON Feed",
+      "type": "application/feed+json",
+      "url": "https://quranstudio.bond/feed.json",
+      "description": "JSON Feed of Quran Studio pages and blog articles about creating Quran recitation videos, with cover images and publish dates.",
+      "representativeQueries": [
+        "latest Quran Studio blog articles",
+        "guides on making Quran recitation videos",
+        "how to add Urdu translation to a Quran video"
+      ],
+      "tags": [
+        "quran",
+        "blog",
+        "feed"
+      ]
+    },
+    {
+      "identifier": "urn:air:quranstudio.bond:docs:llms-full",
+      "displayName": "Quran Studio Full Text for LLMs",
+      "type": "text/plain",
+      "url": "https://quranstudio.bond/llms-full.txt",
+      "description": "Full text of the Quran Studio site overview and all blog articles in one plain-text file for AI agents and LLMs.",
+      "representativeQueries": [
+        "what is Quran Studio and what can it do",
+        "full text of Quran Studio guides and articles",
+        "how to create a Quran recitation video step by step"
+      ],
+      "tags": [
+        "quran",
+        "documentation",
+        "llms"
+      ]
+    }
+  ]
+}
