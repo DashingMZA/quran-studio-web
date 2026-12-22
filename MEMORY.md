@@ -459,3 +459,10 @@
 - Fixes pushed: consent Privacy Policy link underlined
   (a11y 95), screenshot carousel 960w variants (2981a37) +
   sizes 830px so desktop stops loading 1280w (38->28 KB).
+- CLS culprit PROVEN: PSI run showed injected
+  google_ads_iframe (site-ads) — AdSense Auto Ads fill
+  intermittently shifts body (0.731). After redeploy:
+  mobile 100/100/100/100, accessibility 100 everywhere.
+  Owner's own PSI screenshots 2026-12-22: desktop AND
+  mobile 100 across all categories + Agentic 3/3.
+  Auto ads off in AdSense console = stable fix (owner-side).
