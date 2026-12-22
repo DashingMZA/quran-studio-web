@@ -398,3 +398,10 @@
   `.agents/skills/quran-blog-hero/SKILL.md`, with AGENTS.md pointing
   agents to `.agents/skills/` so skills get used; more skills can be
   added later (new folder + SKILL.md + one line in AGENTS.md list).
+
+## 2026-12-22 — Blog grid: 2 columns, full thumbnail images
+- Owner screenshot: /blog cards cropped the new thumbnail covers.
+  Fix in src/styles/global.css: .blog-list is now repeat(2, 1fr)
+  (1 column under 640px); .blog-card-img and .blog-hero get
+  height:auto + aspect-ratio 16/9 + object-fit cover so the full
+  thumbnail shows. Owner redeploys on Cloudflare.
