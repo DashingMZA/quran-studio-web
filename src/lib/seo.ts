@@ -1,4 +1,4 @@
-import { DEFAULT_SEO, SITE_URL, type SeoProps } from "../config/site";
+import { DEFAULT_SEO, SITE_URL, SOCIAL_IMAGE, type SeoProps } from "../config/site";
 
 interface SeoInput {
   /** Page-specific title; falls back to the site default */
@@ -7,6 +7,8 @@ interface SeoInput {
   description?: string;
   /** URL path, e.g. "/download". Use "/" for the homepage. */
   path: string;
+  /** Page-specific social image (e.g. a blog hero); default when omitted */
+  image?: string;
 }
 
 /**
@@ -18,7 +20,7 @@ interface SeoInput {
  * social scrapers (Facebook, X, WhatsApp…) ignore relative image URLs.
  * The raw values in src/config/site.ts stay exactly as the owner gave them.
  */
-export function seo({ title, description, path }: SeoInput): SeoProps {
+export function seo({ title, description, path, image }: SeoInput): SeoProps {
   const cleanPath = path === "/" ? "" : path;
   const url = `${SITE_URL}${cleanPath}`;
   const abs = (u: string) => (u.startsWith("http") ? u : `${SITE_URL}${u}`);
@@ -32,11 +34,20 @@ export function seo({ title, description, path }: SeoInput): SeoProps {
     ogtitle: title ?? DEFAULT_SEO.ogtitle,
     ogdescription: description ?? DEFAULT_SEO.ogdescription,
     ogurl: url,
-    ogimage: abs(DEFAULT_SEO.ogimage),
+    ogimage: image ? abs(image) : SOCIAL_IMAGE,
     ogimagealt: title ?? DEFAULT_SEO.ogimagealt,
+    ogimagetype: image
+      ? image.endsWith(".webp")
+        ? "image/webp"
+        : image.endsWith(".png")
+          ? "image/png"
+          : "image/jpeg"
+      : DEFAULT_SEO.ogimagetype,
+    ogimagewidth: image ? "1200" : DEFAULT_SEO.ogimagewidth,
+    ogimageheight: image ? "675" : DEFAULT_SEO.ogimageheight,
     twittertitle: title ?? DEFAULT_SEO.twittertitle,
     twitterdescription: description ?? DEFAULT_SEO.twitterdescription,
-    twitterimage: abs(DEFAULT_SEO.twitterimage),
+    twitterimage: image ? abs(image) : SOCIAL_IMAGE,
     twitterimagealt: title ?? DEFAULT_SEO.twitterimagealt,
   };
 }

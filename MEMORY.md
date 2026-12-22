@@ -430,3 +430,10 @@
   still in public/blog (GitHub App cannot bulk-delete;
   owner can remove them in one local commit). Masters in
   public/orignal-blogs stay JPG. Local build OK (39 pages).
+
+## 2026-12-22 — Articles use their own image for social sharing
+- og:image/twitter:image were hardcoded to the default
+  SOCIAL_IMAGE in Layout.astro. Now seo() accepts a per-page
+  image; BlogPost passes heroImage, so each article shares
+  with its own cover (1200x675 WebP). Non-article pages keep
+  the exact previous default. Local build verified both.
