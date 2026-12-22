@@ -1,5 +1,6 @@
 ---
 title: "Ayat ul Kursi Video: How to Create One in 10 Minutes"
+seoTitle: "Ayat ul Kursi Video Maker — Create in 10 Minutes | Quran Studio"
 description: "Make a polished ayat ul kursi video in about ten minutes, from picking the verse to choosing a reciter, styling the text, and exporting in HD."
 pubDate: "Oct 22 2026"
 updatedDate: "Dec 22 2026"

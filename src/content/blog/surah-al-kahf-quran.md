@@ -1,5 +1,6 @@
 ---
 title: "Surah Al-Kahf in the Quran: Friday Recitation, Benefits and Lessons"
+seoTitle: "Surah Al-Kahf — Friday Benefits & Lessons | Quran Studio"
 description: "Surah Al-Kahf in the quran is the 18th chapter with 110 verses. Learn its four stories, why Muslims read it every Friday, and its well-known virtues."
 pubDate: "Dec 15 2026"
 heroImage: "/blog/surah-al-kahf-quran.webp"

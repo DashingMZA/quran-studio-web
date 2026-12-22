@@ -1,5 +1,6 @@
 ---
 title: "Best Quran Video Maker Software: Free vs Paid"
+seoTitle: "Best Quran Video Maker Software in 2026 (Free) | Quran Studio"
 description: "Looking for the best quran video maker? Compare free and paid options in 2026, from dedicated Quran tools to general video editors, and pick the right one."
 pubDate: "Oct 16 2026"
 updatedDate: "Dec 22 2026"

@@ -1,5 +1,6 @@
 ---
 title: "How Many Verses Are in the Quran? The Total Count Explained"
+seoTitle: "How Many Verses in the Quran? Total Count | Quran Studio"
 description: "How many verses in the quran? The commonly cited total is 6,236 verses, or 6,349 including the bismillah. Here is why counts differ and why 6,666 is a myth."
 pubDate: "Dec 9 2026"
 heroImage: "/blog/how-many-verses-in-quran.webp"

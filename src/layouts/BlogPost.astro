@@ -7,6 +7,7 @@ import { seo } from "../lib/seo";
 
 interface Props {
   title: string;
+  seoTitle?: string;
   description: string;
   pubDate: Date;
   heroImage?: string;
@@ -15,7 +16,7 @@ interface Props {
   next: { slug: string; title: string; heroImage?: string } | null;
 }
 
-const { title, description, pubDate, heroImage, slug, prev, next } = Astro.props;
+const { title, seoTitle, description, pubDate, heroImage, slug, prev, next } = Astro.props;
 const dateStr = pubDate.toLocaleDateString("en-US", {
   year: "numeric",
   month: "long",
@@ -25,7 +26,7 @@ const dateStr = pubDate.toLocaleDateString("en-US", {
 
 <Layout
   {...seo({
-    title: title,
+    title: seoTitle ?? title,
     description,
     path: "/blog/" + slug,
     image: heroImage,

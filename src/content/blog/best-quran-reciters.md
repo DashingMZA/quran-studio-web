@@ -1,5 +1,6 @@
 ---
 title: "Best Quran Reciters: 10 Beautiful Voices Every Listener Should Know"
+seoTitle: "10 Best Quran Reciters with Beautiful Voices | Quran Studio"
 description: "Meet the best quran reciters, from Mishary Alafasy and Abdul Basit to Al-Minshawi and Al-Husary, and learn how to choose a reciter for listening and videos."
 pubDate: "Dec 10 2026"
 heroImage: "/blog/best-quran-reciters.webp"

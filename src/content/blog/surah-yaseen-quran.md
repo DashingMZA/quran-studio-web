@@ -1,5 +1,6 @@
 ---
 title: "Yaseen Surah in the Quran: Full Guide to Surah Yasin (Text, Benefits, Recitation)"
+seoTitle: "Yaseen Surah (Surah Yasin) — Benefits & Guide | Quran Studio"
 description: "Yaseen surah quran guide: Surah Yasin is the 36th chapter with 83 verses, called the heart of the Quran. Learn its themes, benefits and recitation tips."
 pubDate: "Dec 21 2026"
 heroImage: "/blog/surah-yaseen-quran.webp"

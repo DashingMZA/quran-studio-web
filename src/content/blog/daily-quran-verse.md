@@ -1,5 +1,6 @@
 ---
 title: "Daily Quran Verse: 30 Short Verses for Every Day of the Month"
+seoTitle: "Daily Quran Verse — 30 Short Verses for Every Day | Quran Studio"
 description: "A daily quran verse for every day of the month: 30 short verses on gratitude, patience, hope and guidance, with translations and references to reflect on."
 pubDate: "Dec 12 2026"
 heroImage: "/blog/daily-quran-verse.webp"

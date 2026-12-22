@@ -1,5 +1,6 @@
 ---
 title: "Quran Verses About Marriage: Love, Mercy and Partnership in Islam"
+seoTitle: "Quran Verses About Marriage & Partnership | Quran Studio"
 description: "Explore quran verses about marriage on love, mercy and tranquillity, including 30:21 and 2:187, and what they teach about a strong, kind Muslim marriage."
 pubDate: "Dec 13 2026"
 heroImage: "/blog/quran-verses-about-marriage.webp"

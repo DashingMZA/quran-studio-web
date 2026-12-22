@@ -1,5 +1,6 @@
 ---
 title: "Quran with Urdu Translation: How to Read and Understand Every Verse"
+seoTitle: "Quran with Urdu Translation — Read & Understand | Quran Studio"
 description: "Reading the quran with urdu translation helps millions understand every verse. Famous Urdu translations, translation vs tafsir, and how to read daily."
 pubDate: "Dec 14 2026"
 heroImage: "/blog/quran-with-urdu-translation.webp"

@@ -1,5 +1,6 @@
 ---
 title: "Quran Reels for Instagram & TikTok: Creator Guide"
+seoTitle: "Quran Reels for Instagram & TikTok — Guide | Quran Studio"
 description: "A practical guide to quran reels: picking verses, vertical formatting, styling for small screens, and posting tips for Instagram and TikTok growth."
 pubDate: "Oct 18 2026"
 updatedDate: "Dec 22 2026"

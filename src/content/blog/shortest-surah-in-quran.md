@@ -1,5 +1,6 @@
 ---
 title: "Shortest Surah in the Quran: Surah Al-Kawthar and Its Meaning"
+seoTitle: "Shortest Surah in the Quran — Al-Kawthar | Quran Studio"
 description: "The shortest surah in the quran is Al-Kawthar, just three verses. Read its full translation, the meaning of Kawthar, and other very short surahs to learn."
 pubDate: "Dec 16 2026"
 heroImage: "/blog/shortest-surah-in-quran.webp"

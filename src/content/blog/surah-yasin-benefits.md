@@ -1,5 +1,6 @@
 ---
 title: "Surah Yasin Benefits: Why It Is Called the Heart of the Quran"
+seoTitle: "Surah Yasin Benefits — Heart of the Quran | Quran Studio"
 description: "Explore surah yasin benefits: why it is called the heart of the Quran, when Muslims recite it, its themes of resurrection and mercy, and how to benefit daily."
 pubDate: "Dec 8 2026"
 heroImage: "/blog/surah-yasin-benefits.webp"

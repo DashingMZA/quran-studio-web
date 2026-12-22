@@ -1,5 +1,6 @@
 ---
 title: "How Many Juz Are in the Quran? The 30 Parts Explained"
+seoTitle: "How Many Juz in the Quran? 30 Parts Explained | Quran Studio"
 description: "How many juz in the quran? There are 30 juz, one for each day of the month. Learn what a juz is, how it differs from a surah, and how to read one a day."
 pubDate: "Dec 17 2026"
 heroImage: "/blog/how-many-juz-in-quran.webp"

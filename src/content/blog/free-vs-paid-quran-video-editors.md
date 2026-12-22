@@ -1,5 +1,6 @@
 ---
 title: "Free vs Paid Quran Video Editors: Which Is Better?"
+seoTitle: "Free vs Paid Quran Video Editors Compared | Quran Studio"
 description: "Compare free quran video editor tools with paid options, so you can decide which one fits your workflow, budget, and video quality needs for your channel."
 pubDate: "Oct 24 2026"
 updatedDate: "Dec 22 2026"

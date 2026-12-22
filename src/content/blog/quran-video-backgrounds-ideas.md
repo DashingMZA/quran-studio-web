@@ -1,5 +1,6 @@
 ---
 title: "Quran Video Backgrounds: Ideas, Sources & Design Tips"
+seoTitle: "Quran Video Backgrounds — Ideas & Free Sources | Quran Studio"
 description: "Explore quran video background ideas, free and paid sources, and design tips that keep your recitation text clear and beautiful on every screen."
 pubDate: "Oct 23 2026"
 updatedDate: "Dec 22 2026"

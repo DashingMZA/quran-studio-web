@@ -1,5 +1,6 @@
 ---
 title: "Quran Verse of the Day: How to Start a Daily Verse Habit (With Examples)"
+seoTitle: "Quran Verse of the Day — Daily Verse Habit | Quran Studio"
 description: "Quran verse of the day made simple: benefits of a daily verse, 7 beautiful example verses for your week, and how to share them on WhatsApp and reels daily."
 pubDate: "Dec 18 2026"
 heroImage: "/blog/quran-verse-of-the-day.webp"

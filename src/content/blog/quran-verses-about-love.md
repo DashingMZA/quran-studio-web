@@ -1,5 +1,6 @@
 ---
 title: "Quran Verses About Love: Allah's Love, Mercy and Compassion"
+seoTitle: "Quran Verses About Love, Mercy & Compassion | Quran Studio"
 description: "Discover quran verses about love: Allah's love for the believers, love for the Prophet, love between spouses, and mercy toward all of creation, with references."
 pubDate: "Dec 11 2026"
 heroImage: "/blog/quran-verses-about-love.webp"

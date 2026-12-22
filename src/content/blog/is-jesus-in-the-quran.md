@@ -1,5 +1,6 @@
 ---
 title: "Is Jesus in the Quran? What the Quran Says About Isa (Jesus) and Mary"
+seoTitle: "Is Jesus in the Quran? Isa & Mary in Islam | Quran Studio"
 description: "Is jesus in the quran? Yes, Isa ibn Maryam is mentioned by name 25 times as a prophet and messenger. Learn about his birth, miracles and mother Mary clearly."
 pubDate: "Dec 19 2026"
 heroImage: "/blog/is-jesus-in-the-quran.webp"

@@ -466,3 +466,10 @@
   Owner's own PSI screenshots 2026-12-22: desktop AND
   mobile 100 across all categories + Agentic 3/3.
   Auto ads off in AdSense console = stable fix (owner-side).
+
+## 2026-12-22 — Separate SEO title per article
+- Frontmatter gained optional `seoTitle` (schema + BlogPost +
+  [...slug]): used for <title>/og/twitter; `title` remains
+  the H1, blog card and feed title. All 25 articles got a
+  keyword-first seoTitle with "| Quran Studio" suffix
+  (<=70 chars). Local build verified title vs H1 differ.

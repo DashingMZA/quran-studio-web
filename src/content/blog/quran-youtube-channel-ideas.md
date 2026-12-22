@@ -1,5 +1,6 @@
 ---
 title: "Quran YouTube Channel Ideas: Grow with Recitation Videos"
+seoTitle: "Quran YouTube Channel Ideas to Grow Fast | Quran Studio"
 description: "Practical quran youtube channel ideas, from daily verse series to themed playlists, that help you grow steadily with recitation videos on YouTube."
 pubDate: "Oct 21 2026"
 updatedDate: "Dec 22 2026"

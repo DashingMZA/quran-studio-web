@@ -1,5 +1,6 @@
 ---
 title: "Quran in Quran: What the Quran Says About Itself (Complete Guide)"
+seoTitle: "Quran in Quran — What the Quran Says About Itself | Quran Studio"
 description: "Discover what the Quran in Quran says about itself: guidance, mercy and light, its 114 surahs and 30 juz, and how to read, listen and share it today easily."
 pubDate: "Dec 22 2026"
 heroImage: "/blog/quran-in-quran.webp"
