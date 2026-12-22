@@ -334,3 +334,15 @@
 - Dono states local build mein verify ki gayi hain: false par
   static script maujood + GA-only banner; true par static script
   ghaib + loader maujood + ads wala banner text.
+
+## CI test:types fix — astro sync (2026-12-22, pushed)
+- CI fail ho rahi thi: test:types (tsc --noEmit) par 9 TS7006
+  implicit-any errors (llms.txt.ts, rss.xml.ts, sitemap.xml.ts ke
+  sort/map callbacks). Wajah: .astro/ gitignored hai, CI fresh
+  checkout mein generated content types nahi hotay, is liye
+  getCollection("blog") untyped ho jata hai. Local par .astro/
+  maujood honay se pass ho jata tha.
+- Fix: package.json test:types ab "astro sync && tsc --noEmit
+  -p tsconfig.json" hai — CI pehle types generate karta hai.
+  Feed files mein koi change nahi. Local par .astro/ hata kar
+  CI wali haalat mein verify kiya gaya.
