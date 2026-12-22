@@ -413,3 +413,9 @@
   (prev/next props), BlogPost.astro (card markup), global.css
   (.blog-prevnext/.blog-pn-*). Local build OK (39 pages),
   prev/next verified in dist output. Owner redeploys on Cloudflare.
+
+## 2026-12-22 — Original hero masters in public/orignal-blogs
+- Owner asked for the 1672x941 master images inside the repo:
+  all 25 saved in `public/orignal-blogs/` (owner's spelling)
+  in commit 0c96b8b. Site covers remain the 1200x675 + 600
+  versions in public/blog.
