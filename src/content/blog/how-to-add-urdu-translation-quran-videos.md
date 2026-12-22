@@ -2,6 +2,7 @@
 title: "How to Add Urdu Translation to Quran Videos"
 description: "Learn how to add an Urdu translation to a Quran video, with simple steps for timing, fonts, and layout that keep the translation clear and readable."
 pubDate: "Oct 20 2026"
+updatedDate: "Dec 22 2026"
 heroImage: "/blog/how-to-add-urdu-translation-quran-videos.jpg"
 ---
 
@@ -85,3 +86,5 @@ Before you publish your next video, run through this list:
 - Full video watched once from start to finish
 
 Once you have done this process a few times, it becomes quick. You can [download Quran Studio](/download) to try a workflow where the Urdu translation toggle, verse timings, and HD export are built in, and the [how it works](/how-it-works) page shows the full process from verse selection to finished video.
+
+Translation on screen helps viewers follow every word. For your own reading, see our guide to the [Quran with Urdu translation](/blog/quran-with-urdu-translation), and pick short passages from our [daily Quran verse](/blog/daily-quran-verse) list for your next videos.

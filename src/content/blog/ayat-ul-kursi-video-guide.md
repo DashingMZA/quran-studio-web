@@ -2,6 +2,7 @@
 title: "Ayat ul Kursi Video: How to Create One in 10 Minutes"
 description: "Make a polished ayat ul kursi video in about ten minutes, from picking the verse to choosing a reciter, styling the text, and exporting in HD."
 pubDate: "Oct 22 2026"
+updatedDate: "Dec 22 2026"
 heroImage: "/blog/ayat-ul-kursi-video-guide.jpg"
 ---
 
@@ -79,3 +80,5 @@ Another mistake is choosing a busy background. Animated scenes, bright colors, a
 Ayat ul Kursi is searched for and shared constantly, which means a good video keeps finding new viewers long after you publish it. It is also a verse people return to daily, so a well-made version earns repeat views.
 
 Ten minutes is realistic once your template is set. The first video may take longer, and that is fine. Spend the extra time on your font, colors, and background choices, save them as your template, and every Ayat ul Kursi video after that will genuinely take ten minutes.
+
+Ayat-ul-Kursi is often the first passage people turn into a video. Two other passages readers ask about most are [Surah Yaseen](/blog/surah-yaseen-quran), the heart of the Quran, and its [benefits](/blog/surah-yasin-benefits). For a smaller daily project, a [Quran verse of the day](/blog/quran-verse-of-the-day) video takes only a few minutes to make.

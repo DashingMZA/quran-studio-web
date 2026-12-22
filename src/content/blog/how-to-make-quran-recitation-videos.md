@@ -2,6 +2,7 @@
 title: "How to Make Quran Recitation Videos for YouTube"
 description: "Learn how to make quran recitation video content for YouTube, from picking verses and a reciter to styling, exporting in HD, and uploading it."
 pubDate: "Oct 15 2026"
+updatedDate: "Dec 22 2026"
 heroImage: "/blog/how-to-make-quran-recitation-videos.jpg"
 ---
 
@@ -68,3 +69,5 @@ All of these are easy to fix: preview on your phone before uploading, keep backg
 You do not need a perfect setup to begin. Pick one short passage, one reciter, and one clean style, and publish your first video. Each video you make will teach you something, and your style will improve naturally over time.
 
 If you want a free tool to start with, you can [download Quran Studio](/download). It is open source, runs on Windows, and handles verse selection, reciter audio, styling, syncing, and HD export in one place. The [features](/features) page shows everything it can do. Your first video is closer than you think.
+
+Ready for your first project? [Surah Yaseen](/blog/surah-yaseen-quran) is one of the most requested passages, and pairing it with one of the [best Quran reciters](/blog/best-quran-reciters) makes a strong first upload. To plan a whole series, it also helps to know [how many surahs are in the Quran](/blog/how-many-surahs-in-quran) and how they are organised.

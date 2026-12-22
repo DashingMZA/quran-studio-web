@@ -346,3 +346,33 @@
   -p tsconfig.json" hai — CI pehle types generate karta hai.
   Feed files mein koi change nahi. Local par .astro/ hata kar
   CI wali haalat mein verify kiya gaya.
+
+## Blog expansion — 15 keyword articles (2026-12-22)
+- KWScanner lookup (US, Google Search only, 40 credits, balance
+  240 → 200) on 40 Quran keywords. Top: quran in quran 201,000;
+  yaseen surah quran 49,500; how many surahs 2,400; is jesus in
+  the quran 1,600; quran verse of the day 1,600 (rising).
+  Background-video / video-maker keywords: 0 US volume.
+- 15 new articles (top 15 keywords), 900–1,200 words each, FAQ
+  section, pubDates staggered Dec 8–22 2026: quran-in-quran,
+  surah-yaseen-quran, how-many-surahs-in-quran,
+  is-jesus-in-the-quran, quran-verse-of-the-day,
+  how-many-juz-in-quran, shortest-surah-in-quran,
+  surah-al-kahf-quran, quran-with-urdu-translation,
+  quran-verses-about-marriage, daily-quran-verse,
+  quran-verses-about-love, best-quran-reciters,
+  how-many-verses-in-quran, surah-yasin-benefits.
+- Cover images: same cinematic dark-green/gold style as Oct
+  covers, 1200x675 JPG + 600x338 srcset variant each
+  (public/blog/<slug>.jpg, <slug>-600.jpg). Uploaded via GitHub
+  web UI (binaries cannot go through the GitHub App push).
+- Internal linking: every new article links to other new
+  articles, old articles, and main pages (home/download/
+  features/how-it-works/faq). Old 10 articles got a closing
+  paragraph linking to 2–3 new articles + updatedDate
+  Dec 22 2026. Layout "Keep reading" block is random 3 posts.
+- Verified locally: astro build OK (39 pages), link check clean
+  for all blog/page links (only local-tree-missing /icons/*
+  flagged; those exist on remote).
+- Ranking note given to owner: SEO best practices applied, low
+  competition, but top-5 ranking cannot be guaranteed.
