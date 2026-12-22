@@ -376,3 +376,19 @@
   flagged; those exist on remote).
 - Ranking note given to owner: SEO best practices applied, low
   competition, but top-5 ranking cannot be guaranteed.
+
+## 2026-12-22 — Thumbnail-style hero images for all 25 articles
+- Owner supplied a SKILL.md (saved as custom skill `quran-blog-hero`)
+  and approved remaking every article cover in that glossy
+  YouTube-thumbnail style (navy/gold, mosque, lantern, bold
+  headline, chips, ticks, red callout). Layout A how-tos,
+  B guides, C best-quran-reciters (empty lantern cards, no faces).
+- On-image text taken from each article only; spelling checked
+  letter-for-letter on all 25. Arabic/Urdu panel text overlaid
+  afterwards with a real font (Noto Naskh Arabic Bold), copied
+  from trusted sources (api.alquran.cloud surah names + 1:1,
+  ar/ur Wikipedia titles) — owner to proofread against a mushaf.
+- Masters 1672x941 kept in ~/workspace/quran-blog-heroes/;
+  site versions 1200x675 + 600x338 replaced public/blog covers
+  (same filenames) in commit 83450b3 (50 files, GitHub web UI).
+- Owner redeploys manually on Cloudflare; live check after that.
