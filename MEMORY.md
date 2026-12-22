@@ -405,3 +405,11 @@
   (1 column under 640px); .blog-card-img and .blog-hero get
   height:auto + aspect-ratio 16/9 + object-fit cover so the full
   thumbnail shows. Owner redeploys on Cloudflare.
+
+## 2026-12-22 — Keep reading: previous/next cards with thumbnails
+- Replaced the random 3 text-only related links with previous/next
+  article cards (by pubDate) showing small 16:9 thumbnail, label
+  (Previous/Next article) and title. Changed [...slug].astro
+  (prev/next props), BlogPost.astro (card markup), global.css
+  (.blog-prevnext/.blog-pn-*). Local build OK (39 pages),
+  prev/next verified in dist output. Owner redeploys on Cloudflare.

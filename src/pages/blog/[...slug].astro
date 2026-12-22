@@ -2,24 +2,33 @@
 import { type CollectionEntry, getCollection, render } from "astro:content";
 import BlogPost from "../../layouts/BlogPost.astro";
 
+type NavPost = { slug: string; title: string; heroImage?: string };
+
 export async function getStaticPaths() {
-  const posts = await getCollection("blog");
-  const all = posts.map((p) => ({ slug: p.id, title: p.data.title }));
-  return posts.map((post) => {
-    const related = all
-      .filter((p) => p.slug !== post.id)
-      .sort(() => 0.5 - Math.random())
-      .slice(0, 3);
+  const posts = (await getCollection("blog")).sort(
+    (a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf()
+  );
+  const toNav = (p: CollectionEntry<"blog"> | undefined): NavPost | null =>
+    p ? { slug: p.id, title: p.data.title, heroImage: p.data.heroImage } : null;
+  return posts.map((post, i) => {
     return {
       params: { slug: post.id },
-      props: { post, related },
+      props: {
+        post,
+        prev: toNav(posts[i - 1]),
+        next: toNav(posts[i + 1]),
+      },
     };
   });
 }
 
-type Props = { post: CollectionEntry<"blog">; related: { slug: string; title: string }[] };
+type Props = {
+  post: CollectionEntry<"blog">;
+  prev: NavPost | null;
+  next: NavPost | null;
+};
 
-const { post, related } = Astro.props;
+const { post, prev, next } = Astro.props;
 const { Content } = await render(post);
 ---
 
@@ -29,7 +38,8 @@ const { Content } = await render(post);
   pubDate={post.data.pubDate}
   heroImage={post.data.heroImage}
   slug={post.id}
-  related={related}
+  prev={prev}
+  next={next}
 >
   <Content />
 </BlogPost>

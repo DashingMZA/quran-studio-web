@@ -11,10 +11,11 @@ interface Props {
   pubDate: Date;
   heroImage?: string;
   slug: string;
-  related: { slug: string; title: string }[];
+  prev: { slug: string; title: string; heroImage?: string } | null;
+  next: { slug: string; title: string; heroImage?: string } | null;
 }
 
-const { title, description, pubDate, heroImage, slug, related } = Astro.props;
+const { title, description, pubDate, heroImage, slug, prev, next } = Astro.props;
 const dateStr = pubDate.toLocaleDateString("en-US", {
   year: "numeric",
   month: "long",
@@ -55,17 +56,52 @@ const dateStr = pubDate.toLocaleDateString("en-US", {
           <slot />
         </div>
         {
-          related.length > 0 && (
-            <div class="blog-related">
+          (prev || next) && (
+            <nav class="blog-related" aria-label="More articles">
               <h2>Keep reading</h2>
-              <ul>
-                {related.map((r) => (
-                  <li>
-                    <a href={"/blog/" + r.slug}>{r.title}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
+              <div class="blog-prevnext">
+                {prev ? (
+                  <a href={"/blog/" + prev.slug} class="blog-pn-card">
+                    {prev.heroImage && (
+                      <img
+                        src={prev.heroImage.replace(".jpg", "-600.jpg")}
+                        alt={prev.title}
+                        class="blog-pn-img"
+                        width="600"
+                        height="338"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    )}
+                    <div class="blog-pn-body">
+                      <span class="blog-pn-label">&larr; Previous article</span>
+                      <span class="blog-pn-title">{prev.title}</span>
+                    </div>
+                  </a>
+                ) : (
+                  <span />
+                )}
+                {next && (
+                  <a href={"/blog/" + next.slug} class="blog-pn-card blog-pn-next">
+                    {next.heroImage && (
+                      <img
+                        src={next.heroImage.replace(".jpg", "-600.jpg")}
+                        alt={next.title}
+                        class="blog-pn-img"
+                        width="600"
+                        height="338"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    )}
+                    <div class="blog-pn-body">
+                      <span class="blog-pn-label">Next article &rarr;</span>
+                      <span class="blog-pn-title">{next.title}</span>
+                    </div>
+                  </a>
+                )}
+              </div>
+            </nav>
           )
         }
         <div class="blog-cta">
