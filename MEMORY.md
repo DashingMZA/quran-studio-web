@@ -437,3 +437,11 @@
   image; BlogPost passes heroImage, so each article shares
   with its own cover (1200x675 WebP). Non-article pages keep
   the exact previous default. Local build verified both.
+
+## 2026-12-22 — llms-full.txt, atom.xml, feed.json
+- Added src/pages/llms-full.txt.ts (llms.txt header/pages +
+  full text of all 25 articles), atom.xml.ts (Atom 1.0) and
+  feed.json.ts (JSON Feed 1.1), mirroring rss.xml.ts content
+  (25 blog posts + 11 pages + web app = 37 items). Layout
+  head now advertises atom + JSON feed next to RSS/llms.
+  Local build verified: valid JSON/XML, llms-full ~180 KB.
