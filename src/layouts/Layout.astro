@@ -85,11 +85,10 @@ const { title, description, themeColor, canonicalUrl, canonicalUrlen, canonicalU
 
     {/* RSS feed for readers & AI agents */}
     <link rel="alternate" type="application/rss+xml" title={`${SITE_URL} — RSS`} href={`${SITE_URL}/rss.xml`} />
-    <link rel="alternate" type="application/atom+xml" title={`${SITE_URL} — Atom`} href={`${SITE_URL}/atom.xml`} />
-    <link rel="alternate" type="application/feed+json" title={`${SITE_URL} — JSON Feed`} href={`${SITE_URL}/feed.json`} />
 
     {/* llms.txt for AI agents & crawlers */}
     <link rel="alternate" type="text/plain" title={`${SITE_NAME} — LLM info`} href={`${SITE_URL}/llms.txt`} />
+    <link rel="alternate" type="text/plain" title={`${SITE_NAME} — LLM full text`} href={`${SITE_URL}/llms-full.txt`} />
 
     {/* schema.org structured data */}
     <StructuredData />

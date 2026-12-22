@@ -445,3 +445,5 @@
   (25 blog posts + 11 pages + web app = 37 items). Layout
   head now advertises atom + JSON feed next to RSS/llms.
   Local build verified: valid JSON/XML, llms-full ~180 KB.
+- Owner approved adding the llms-full.txt discovery link to
+  the head next to llms.txt (Layout.astro).
