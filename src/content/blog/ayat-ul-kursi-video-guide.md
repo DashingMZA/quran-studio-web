@@ -6,7 +6,7 @@ updatedDate: "Dec 22 2026"
 heroImage: "/blog/ayat-ul-kursi-video-guide.jpg"
 ---
 
-# Ayat ul Kursi Video Maker: Creation Tutorial
+## Ayat ul Kursi Video Maker: Creation Tutorial
 
 Ayat ul Kursi, verse 255 of Surah Al-Baqarah, is one of the most recited and shared verses in the Quran. Many people listen to it daily, and a well-made ayat ul kursi video is one of the most reliable pieces of content a creator can publish. The good news is that it does not need to take an afternoon. With the right preparation, you can go from a blank project to a finished HD video in about ten minutes.
 

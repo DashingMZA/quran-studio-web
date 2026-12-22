@@ -6,7 +6,7 @@ updatedDate: "Dec 22 2026"
 heroImage: "/blog/quran-video-backgrounds-ideas.jpg"
 ---
 
-# Islamic Video Backgrounds for Quran Recitations
+## Islamic Video Backgrounds for Quran Recitations
 
 The background is the first thing a viewer notices and the last thing they should think about. A good quran video background creates a calm mood in the first second, then quietly disappears so the recitation and the text can take over. A bad background does the opposite: it fights the text, distracts the eye, and makes an otherwise good video feel cheap.
 

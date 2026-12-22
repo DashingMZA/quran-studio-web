@@ -6,7 +6,7 @@ updatedDate: "Dec 22 2026"
 heroImage: "/blog/how-to-add-urdu-translation-quran-videos.jpg"
 ---
 
-# Quran Video Subtitles: Add Urdu Translation
+## Quran Video Subtitles: Add Urdu Translation
 
 Millions of people understand the Quran better when they can read its meaning alongside the Arabic text. That is why adding an urdu translation quran video overlay is one of the most effective ways to reach Urdu-speaking viewers. A viewer who hears the recitation and reads the translation at the same time understands the message, not just the sound.
 
