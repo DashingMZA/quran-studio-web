@@ -48,13 +48,6 @@ const posts = (await getCollection("blog")).sort(
                 <div class="blog-card-body">
                   <h2>{post.data.title}</h2>
                   <p>{post.data.description}</p>
-                  <span class="blog-card-date">
-                    {post.data.pubDate.toLocaleDateString("en-US", {
-                      year: "numeric",
-                      month: "long",
-                      day: "numeric",
-                    })}
-                  </span>
                 </div>
               </a>
             ))
