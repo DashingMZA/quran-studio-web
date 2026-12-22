@@ -1,11 +1,11 @@
 {
   "name": "quran-studio-web",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.9.1",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
-    "node": ">=24"
+    "node": ">=26"
   },
   "homepage": "https://github.com/DashingMZA/quran-studio-web#readme",
   "keywords": [
@@ -27,12 +27,12 @@
     "test:links": "node scripts/check-links.mjs"
   },
   "dependencies": {
-    "astro": "^7.4.0"
+    "astro": "^7.5.3"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@types/node": "^24.19.2",
-    "typescript": "^7.0.2",
-    "wrangler": "^4.151.1"
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.176.2"
   }
 }
