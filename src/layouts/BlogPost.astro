@@ -33,7 +33,7 @@ const dateStr = pubDate.toLocaleDateString("en-US", {
   <main>
     <article class="section">
       <div class="container">
-        <p class="blog-back"><a href="/blog">← All articles</a></p>
+        <p class="blog-back"><a href="/">Home</a> / <a href="/blog">Blog</a> / <a href={slug}>{title}</a></p>
         <h1 class="section-title">{title}</h1>
         <p class="section-sub">{dateStr} · {SITE_NAME} Blog</p>
         {

@@ -1,9 +1,11 @@
 ---
-title: "Quran Reels for Instagram & TikTok: The Complete Creator Guide"
+title: "Quran Reels for Instagram & TikTok: Creator Guide"
 description: "A practical guide to quran reels: picking verses, vertical formatting, styling for small screens, and posting tips for Instagram and TikTok growth."
 pubDate: "Oct 18 2026"
 heroImage: "/blog/quran-reels-instagram-tiktok-guide.jpg"
 ---
+
+# Islamic Reels: Create Quran Videos for Social Media
 
 Short-form video has changed how people discover Quran content. A beautiful 30-second recitation can reach more people in a day than a long video reaches in a month. If you want to share Quran recitations on Instagram Reels or TikTok, this guide to quran reels covers everything: what to post, how to format it, and how to style it for small screens.
 
